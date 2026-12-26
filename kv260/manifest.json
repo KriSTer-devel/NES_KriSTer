@@ -1,0 +1,23 @@
+{
+  "core_id": "nes",
+  "krister_repo": "https://github.com/KriSTer-devel/NES_KriSTer",
+  "name": "Nintendo Entertainment System (NES)",
+  "category": "Console",
+  "upstream_repo": "https://github.com/MiSTer-devel/NES_MiSTer.git",
+  "upstream_commit": "ea777285778d91c05ae4001e61acd490985960da",
+  "template_repo": "https://github.com/KriSTer-devel/Template_KriSTer",
+  "main_repo": "https://github.com/KriSTer-devel/Main_KriSTer",
+  "vivado_tcl": "kv260/build_nes_kv260.tcl",
+  "rtl_file_count": 37,
+  "pll": {
+    "vco_mhz": 1460.417,
+    "err_pct": 0.0078,
+    "mult_f": 87.625,
+    "divclk_divide": 3,
+    "clk0_divide_f": 17.0,
+    "clk1_divide": 34,
+    "clk2_divide": 68
+  },
+  "verification_status": "VERIFIED LIVE HDMI PASS",
+  "hdmi_status": "256x240 @ 60.10 Hz, AXI_ERR=0"
+}
